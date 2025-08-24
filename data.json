@@ -1,0 +1,140 @@
+{
+  "weddingDate": "2025-02-08",
+  "guests": [
+    {
+      "id": 1,
+      "name": "Amit Sharma",
+      "rsvp": "Yes",
+      "meal": "Veg",
+      "plusOne": true,
+      "plusOneName": "Priya Sharma",
+      "notes": "Family friend"
+    },
+    {
+      "id": 2,
+      "name": "Rajesh Patel",
+      "rsvp": "Pending",
+      "meal": "Non-Veg",
+      "plusOne": false,
+      "plusOneName": "",
+      "notes": "College friend"
+    },
+    {
+      "id": 3,
+      "name": "Meera Singh",
+      "rsvp": "Yes",
+      "meal": "Veg",
+      "plusOne": false,
+      "plusOneName": "",
+      "notes": "Work colleague"
+    }
+  ],
+  "budget": {
+    "total": 500000,
+    "expenses": [
+      {
+        "id": 1,
+        "category": "Venue",
+        "estimated": 200000,
+        "actual": 180000,
+        "dueDate": "2025-01-15",
+        "notes": "Deposit paid"
+      },
+      {
+        "id": 2,
+        "category": "Catering",
+        "estimated": 150000,
+        "actual": 0,
+        "dueDate": "2025-01-30",
+        "notes": "Still negotiating"
+      },
+      {
+        "id": 3,
+        "category": "Decoration",
+        "estimated": 80000,
+        "actual": 50000,
+        "dueDate": "2025-02-01",
+        "notes": "Advance paid"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "task": "Book decorator",
+      "due": "2025-01-15",
+      "priority": "High",
+      "category": "Decoration",
+      "done": false,
+      "notes": "Contact Royal Decorators"
+    },
+    {
+      "id": 2,
+      "task": "Finalize menu",
+      "due": "2025-01-20",
+      "priority": "High",
+      "category": "Catering",
+      "done": false,
+      "notes": "Include vegetarian options"
+    },
+    {
+      "id": 3,
+      "task": "Send invitations",
+      "due": "2025-01-10",
+      "priority": "Medium",
+      "category": "Invitations",
+      "done": true,
+      "notes": "All invitations sent"
+    },
+    {
+      "id": 4,
+      "task": "Book photographer",
+      "due": "2025-01-25",
+      "priority": "High",
+      "category": "Photography",
+      "done": false,
+      "notes": "Check portfolio and pricing"
+    }
+  ],
+  "vendors": [
+    {
+      "id": 1,
+      "name": "Royal Decorators",
+      "service": "Decoration",
+      "contact": "Ramesh Kumar",
+      "email": "ramesh@royaldecorators.com",
+      "phone": "+91-98765-43210",
+      "status": "Confirmed",
+      "advancePaid": 50000,
+      "totalAmount": 80000,
+      "paymentStatus": "Partial",
+      "notes": "Will provide flowers, lights, and stage decoration"
+    },
+    {
+      "id": 2,
+      "name": "Taj Catering Services",
+      "service": "Catering",
+      "contact": "Sunita Patel",
+      "email": "sunita@tajcatering.com",
+      "phone": "+91-98765-43211",
+      "status": "Pending",
+      "advancePaid": 0,
+      "totalAmount": 150000,
+      "paymentStatus": "Pending",
+      "notes": "Offering both vegetarian and non-vegetarian options"
+    },
+    {
+      "id": 3,
+      "name": "Grand Palace Hotel",
+      "service": "Venue",
+      "contact": "Manager",
+      "email": "events@grandpalace.com",
+      "phone": "+91-98765-43212",
+      "status": "Confirmed",
+      "advancePaid": 180000,
+      "totalAmount": 200000,
+      "paymentStatus": "Partial",
+      "notes": "Main hall with 200 capacity, parking available"
+    }
+  ]
+}
